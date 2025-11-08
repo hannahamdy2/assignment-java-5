@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Weather</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css">
+
+</head>
+
+<body style="background-color: #1E202B;">
+    <main>
+        <!-- Header -->
+        <header class="d-flex justify-content-between align-items-center">
+            <div class="logo d-flex align-items-center" style="gap: 10px;">
+                <span class="icon"> <img src="./images/logo.png" alt="logo"></span>
+                <div class="text">
+                    <h2 class="text-white">Weather</h2>
+                    <p>tagline goes here</p>
+                </div>
+            </div>
+
+            <nav>
+                <span><a href="#">Home</a></span>
+                <a href="#">News</a>
+                <a href="#">Live cameras</a>
+                <a href="#">Photos</a>
+                <a href="#">Contact</a>
+            </nav>
+        </header>
+        <!-- Background Image -->
+        <section class="hero">
+            <div class="background">
+                <div class="container">
+                    <form class="form position-relative">
+                        <input type="text" placeholder="Find your location...">
+                        <button>Find</button>
+                    </form>
+                </div>
+
+                <!-- Weather Cards -->
+
+                <div class="container mt-5">
+                    <div class="row d-lg-flex">
+                        <div class="today col-lg-4">
+                            <div class="today-header d-flex justify-content-between">
+                                <div class="day">Saturday</div>
+                                <div class=" date">8November</div>
+                            </div>
+                            <div class="today-content">
+                                <div class="location">Cairo</div>
+                                <div class="degree">
+                                    <div class="num">27.2<sup>o</sup>C</div>
+
+                                    <div class="today-icon">
+                                        <img src="./images/116.png" alt="" width="90">
+                                    </div>
+                                </div>
+                                <div class="custom">Partly cloudy</div>
+                                <span><img src="./images/icon-umberella.png" alt="">20%</span>
+                                <span><img src="./images/icon-wind.png" alt="">18km/h</span>
+                                <span><img src="./images/icon-compass.png" alt="">East</span>
+                            </div>
+                        </div>
+                        <div class="tomorow col-lg-4">
+                            <div class="tomorow-header ">
+                                <div class="day">Sunday</div>
+                            </div>
+                            <div class="tomorow-content">
+                                <div class="tomorow-icon">
+                                    <img src="./images/113.png" alt="" width="90">
+                                </div>
+                                <div class="degree">
+                                    <div class="num">29.2<sup>o</sup>C</div>
+                                    <div class="numm">20<sup>o</sup></div>
+                                </div>
+                                <div class="custom">Sunny</div>
+                            </div>
+                        </div>
+                        <div class="after col-lg-4">
+                            <div class="after-header">
+                                <div class="day">Monday</div>
+                            </div>
+                            <div class="after-content">
+                                <div class="after-icon">
+                                    <img src="./images/113.png" alt="" width="90">
+                                </div>
+                                <div class="degree">
+                                    <div class="num">29.2<sup>o</sup>C</div>
+                                    <div class="numm">19.6<sup>o</sup></div>
+                                </div>
+                                <div class="custom">Sunny</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- <div class="container mb-5">
+                    <div class="cards d-flex justify-content-center">
+                        <div class="today">
+                            <div class="today-header d-flex justify-content-between">
+                                <div class="day">Saturday</div>
+                                <div class=" date">8November</div>
+                            </div>
+                            <div class="today-content">
+                                <div class="location">Cairo</div>
+                                <div class="degree">
+                                    <div class="num">27.2<sup>o</sup>C</div>
+
+                                    <div class="today-icon">
+                                        <img src="./images/116.png" alt="" width="90">
+                                    </div>
+                                </div>
+                                <div class="custom">Partly cloudy</div>
+                                <span><img src="./images/icon-umberella.png" alt="">20%</span>
+                                <span><img src="./images/icon-wind.png" alt="">18km/h</span>
+                                <span><img src="./images/icon-compass.png" alt="">East</span>
+                            </div>
+                        </div>
+                        <div class="tomorow">
+                            <div class="tomorow-header">
+                                <div class="day">Sunday</div>
+                            </div>
+                            <div class="tomorow-content">
+                                <div class="tomorow-icon">
+                                    <img src="./images/113.png" alt="" width="90">
+                                </div>
+                                <div class="degree">
+                                    <div class="num">29.2<sup>o</sup>C</div>
+                                    <div class="numm">20<sup>o</sup></div>
+                                </div>
+                                <div class="custom">Sunny</div>
+                            </div>
+                        </div>
+                        <div class="after">
+                            <div class="after-header">
+                                <div class="day">Monday</div>
+                            </div>
+                            <div class="after-content">
+                                <div class="after-icon">
+                                    <img src="./images/113.png" alt="" width="90">
+                                </div>
+                                <div class="degree">
+                                    <div class="num">29.2<sup>o</sup>C</div>
+                                    <div class="numm">19.6<sup>o</sup></div>
+                                </div>
+                                <div class="custom">Sunny</div>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+                <!-- last part -->
+                <div class="last-part mt-5">
+                    <div class="d-flex justify-content-around">
+                        <form class="formm position-relative">
+                            <input type="text" placeholder="Enter your email to subscribe...">
+                            <button>Subscribe</button>
+                        </form>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-google"></i></a>
+                            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        </div>
+                    </div>
+                    <p class="copy">Copyright 2024 Company name. Designed by You. All rights reserved</p>
+                </div>
+
+
+            </div>
+        </section>
+
+    </main>
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
